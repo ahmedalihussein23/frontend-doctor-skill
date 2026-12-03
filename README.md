@@ -22,7 +22,7 @@ For an authorized local test site, use its explicit `http://127.0.0.1:PORT` URL.
 | Target | Status |
 |---|---|
 | Agent Skills format | Metadata validated locally |
-| skills CLI | Public install awaits batch release |
+| skills CLI | Public Skills CLI install tested for Codex file placement; runtime behavior inside a live agent was not tested. |
 | Codex / Claude Code / Cursor / Copilot / Gemini CLI | Portable instructions; individual agent runtimes not tested |
 | Browser engine | Playwright Chromium; full browser integration needs Chromium installed |
 
